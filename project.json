@@ -1,0 +1,12 @@
+{
+  "number": 64,
+  "name": "EvidenceContradictionLab",
+  "short": "Typed evidence consistency",
+  "summary": "Flag same-entity same-time typed-fact conflicts without treating normal state changes as contradictions.",
+  "scope": "Typed-fact consistency checks for authored retrieval evidence. Does not extract facts from prose or infer natural-language contradiction like an LLM claim auditor.",
+  "skills": [
+    "Python",
+    "Data Processing",
+    "Software Testing"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "project": "EvidenceContradictionLab",
+  "number": 64,
+  "status": "local_run_passed",
+  "timestamp_utc": "2026-11-28T06:05:32Z",
+  "duration_seconds": 0.15048527717590332,
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "Pillow": "13.0.0",
+    "torch": "2.10.0+cpu",
+    "transformers": "4.57.6",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "mcp": "2.3.0"
+  },
+  "source_sha256": {
+    "common.py": "f195b9f74b106fc8deb5aa2d5f220ffc308c53f4491f5b698328a393827f0702",
+    "experiment.py": "a59950f12d79e0a98b2073dbdc670d5035c357d95e36423c20950f382aaaa30e",
+    "project.json": "19b7ea7b204ddaee102cf5752f30eb2daecd46ee76161e92f88afddf6f8d5f14",
+    "requirements.txt": "33eb232b2ead4ffff0e3b1256e457b26477d2ea6eded746b44a2bbcb53463814",
+    "run.py": "87dce0e01f672499c6cf59c0de271ece93cb7a6f260c8d68ef9b6aa5a8698110"
+  },
+  "result": {
+    "conflicts": [
+      {
+        "a": "a",
+        "b": "b",
+        "entity": "queue",
+        "field": "state",
+        "time": 10
+      }
+    ],
+    "checks": [
+      "Only same-entity same-field same-time disagreement flagged",
+      "Time-separated state changes are not contradictions"
+    ],
+    "scope": "Typed-fact consistency checks for authored retrieval evidence. Does not extract facts from prose or infer natural-language contradiction like an LLM claim auditor."
+  },
+  "models_used": [],
+  "publication_note": "Local fixture checks passed, not independent validation or user approval. Review this run before publishing."
+}
